@@ -246,4 +246,4 @@ This project is open-source and available under the MIT License.
 
 ## Author
 
-Developed by Yohannes
+Developed by Robel Yohannes
